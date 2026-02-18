@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>🌍 “Bridging Languages, One Sentence at a Time.”</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<div class="app-container">
+
+    <h1>🌍 Global AI Language Translator</h1>
+    <p class="tagline">“Bridging Languages, One Sentence at a Time.”</p>
+
+    <div class="translator-box">
+
+        <!-- INPUT -->
+        <div class="text-card">
+            <select id="sourceLang">
+                <option value="auto">Auto Detect</option>
+                <option value="en">English</option>
+                <option value="hi">Hindi</option>
+                <option value="fr">French</option>
+                <option value="es">Spanish</option>
+                <option value="de">German</option>
+                <option value="zh-CN">Chinese</option>
+                <option value="ja">Japanese</option>
+                <option value="ar">Arabic</option>
+                <option value="ru">Russian</option>
+            </select>
+
+            <div class="textarea-wrapper">
+                <textarea id="inputText" placeholder="Type something to translate..."></textarea>
+                <div class="icon-bar">
+                    <i class="fas fa-copy" onclick="copyText('inputText')"></i>
+                    <i class="fas fa-volume-up" onclick="speakText('inputText')"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- OUTPUT -->
+        <div class="text-card">
+            <select id="targetLang">
+                <option value="en">English</option>
+                <option value="hi">Hindi</option>
+                <option value="fr">French</option>
+                <option value="es">Spanish</option>
+                <option value="de">German</option>
+                <option value="zh-CN">Chinese</option>
+                <option value="ja">Japanese</option>
+                <option value="ar">Arabic</option>
+                <option value="ru">Russian</option>
+            </select>
+
+            <div class="textarea-wrapper">
+                <textarea id="outputText" placeholder="Translation will appear here..." readonly></textarea>
+                <div class="icon-bar">
+                    <i class="fas fa-copy" onclick="copyText('outputText')"></i>
+                    <i class="fas fa-volume-up" onclick="speakText('outputText')"></i>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="translate-btn" onclick="translateText()">Translate</button>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
